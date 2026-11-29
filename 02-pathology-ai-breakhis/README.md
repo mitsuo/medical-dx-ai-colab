@@ -30,6 +30,13 @@
 - 教育用の演習コードです。実在の承認済み医療機器（SaMD）の性能とは別物であり、得られる数値は同一データセット内での検証結果に過ぎません。実際の病理診断の最終責任は病理医にあります
 - データセットの出典とライセンスは配布元（BreakHis 公式／Hugging Face ミラー）の条件に従います
 
+## PyTorch 版
+
+同じ内容を PyTorch（torchvision）で実装した版も用意しています。モデルは EfficientNet_V2_S で、学習ループを手書きしているため、TensorFlow 版より「学習の内側」が見える構成です。
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mitsuo/medical-dx-ai-colab/blob/main/02-pathology-ai-breakhis/breakhis-colab-demo-pytorch.ipynb)
+
 ## ファイル
 
-- `breakhis-colab-demo.ipynb` ― ノートブック本体
+- `breakhis-colab-demo.ipynb` ― ノートブック本体（TensorFlow 版）
+- `breakhis-colab-demo-pytorch.ipynb` ― PyTorch 版ノートブック
