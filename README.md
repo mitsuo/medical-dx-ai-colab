@@ -8,5 +8,6 @@
 | 02 | 病理AI診断 ― 乳癌病理画像（BreakHis）の良性／悪性分類 | [02-pathology-ai-breakhis](02-pathology-ai-breakhis/) |
 | 03 | 大腸ポリープ検出SaMD ― 大腸内視鏡画像（Kvasir-SEG）のポリープ・セグメンテーション | [03-colonoscopy-polyp-samd](03-colonoscopy-polyp-samd/) |
 | 04 | 乳癌マンモグラフィ ― 腫瘤クロップ画像（CBIS-DDSM）の良性／悪性分類 | [04-mammography-breast-cancer](04-mammography-breast-cancer/) |
+| 05 | AI開発プラットフォーム・ツール選定 ― MONAI変換デモ | [05-monai-tool-selection](05-monai-tool-selection/) |
 
 いずれも教育用の演習コードです。実在の承認済み医療機器（SaMD）の性能とは別物であり、得られる数値は同一データセット内での検証結果に過ぎません。データセットの出典とライセンスは各フォルダの README とノートブック内の記載に従います。
